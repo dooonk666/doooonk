@@ -1,0 +1,9 @@
+# 进入项目根（如果尚未）
+cd D:\edge_download\shangweiji
+
+# 添加 .gitignore 首先，防止把 .vs 等加入索引
+git add .gitignore
+git commit -m "Add .gitignore" --allow-empty
+
+# 尝试添加所有文件
+git add .
