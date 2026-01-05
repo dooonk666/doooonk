@@ -1,9 +1,37 @@
-# 进入项目根（如果尚未）
-cd D:\edge_download\shangweiji
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
 
-# 添加 .gitignore 首先，防止把 .vs 等加入索引
-git add .gitignore
-git commit -m "Add .gitignore" --allow-empty
+# Build folders
+bin/
+obj/
 
-# 尝试添加所有文件
-git add .
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Build logs
+*.log
+
+# OS generated
+Thumbs.db
+desktop.ini
+
+# Rider caches
+.idea/
+
+# Misc
+*.zip
+*.tar.gz
+
+git config --global core.autocrlf true
+git config --global core.safecrlf warn
