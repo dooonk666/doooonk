@@ -1475,7 +1475,7 @@ namespace BroadbandDataLinkHMI.Controls
             {
                 new NetworkNode {
                     NodeId = "PC-A",
-                    NodeName = "数据链管控PC-A",
+                    NodeName = "数据链管控PC-A---testtesttest",
                     Type = NodeType1.Control,
                     Status = NodeStatus.Online, // 初始值会被构造函数覆盖为Offline
                     SignalStrength = -45.5,
